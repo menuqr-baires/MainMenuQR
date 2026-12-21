@@ -13,16 +13,19 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0C0C0C">
+<meta name="theme-color" content="#F8FAF9">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📱</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 * { margin:0; padding:0; box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 :root{
-  --bg:#0C0C0C; --panel:#161513; --panel2:#1C1A17; --border:#2A2825;
-  --gold:#C9A876; --gold-soft: rgba(201,168,118,0.15);
-  --text:#F3F1ED; --gray:#9B968C; --gray-dim:#8A857B;
+  --bg:#F8FAF9; --panel:#EEF4F1; --panel2:#FFFFFF; --border:#DCE6E1;
+  --head:#0E3F31; --text:#2D3A36; --gray:#55655F; --gray-dim:#66756F;
+  --btn:#136F4D; --btn-hover:#0E5A3E;
+  --gold:#D9911E; --gold-text:#9B6208; --gold-soft:rgba(217,145,30,0.16);
+  --dark:#0E3F31; --on-dark:#F2F7F5; --on-dark-muted:#A8C4BA;
+  --accent:var(--btn); --muted:var(--gray);
 }
 body{ font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); overflow-x:hidden; }
 h1,h2,.display{ font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:1px; }
@@ -278,6 +281,103 @@ footer a:hover{ color:var(--gold); }
   .caso-hint{ display:block; }
   .caso-foot{ margin-top:36px; }
 }
+
+/* ===== TEMA CLARO · blanco + esmeralda + ámbar ===== */
+body{ background:var(--bg); color:var(--text); }
+h1,h2{ color:var(--head); }
+nav{ background:rgba(248,250,249,.92); }
+.nav-logo{ color:var(--head); }
+.nav-logo span,.footer-logo span{ color:var(--gold); }
+.nav-links a:hover{ color:var(--btn); }
+
+/* botones principales: esmeralda */
+.nav-cta,.btn-gold,.combo-bar a,.bp-btn,.cta-email-btn,.price-card.featured .price-btn{ background:var(--btn); color:#fff; border:1px solid var(--btn); }
+.nav-cta:hover,.btn-gold:hover,.bp-btn:hover,.cta-email-btn:hover,.price-card.featured .price-btn:hover{ background:transparent; color:var(--btn); }
+.price-block a{ border-color:var(--btn); color:var(--btn); }
+.price-block a:hover{ background:var(--btn); color:#fff; }
+
+/* etiquetas pequeñas: ámbar oscuro legible; líneas decorativas: ámbar */
+.hero-eyebrow,.sec-label,.lang-code,.caso-num,.card-left .lbl,.ms-item-tag{ color:var(--gold-text); }
+.hero-eyebrow::before,.sec-label::before{ background:var(--gold); }
+
+/* títulos */
+.hero-h1,.sec-title,.hstat-num,.prob-title,.langs-title,.base-plan-title,.caso-cap,.price-amount,.card-right .quote{ color:var(--head); }
+.hero-h1 .accent,.sec-title .accent,.langs-title .accent{ color:var(--gold); }
+.btn-line{ color:var(--head); }
+.btn-line:hover{ border-color:var(--gold); color:var(--btn); }
+
+/* hero: panel derecho esmeralda oscuro */
+.hero-right{ background:var(--dark); }
+.hero-right::before{ border-color:rgba(217,145,30,.38); }
+.hero-right-tag{ color:var(--on-dark-muted); }
+.phone-frame{ box-shadow:0 36px 90px rgba(0,0,0,.45), 0 0 0 1px rgba(217,145,30,.45); }
+.phone-tag{ background:var(--gold); color:var(--head); }
+.phone-tag2{ background:#0A3025; border-color:var(--gold); color:var(--gold); }
+
+/* franja de idiomas */
+.marquee-wrap{ background:var(--dark); border-color:rgba(255,255,255,.08); }
+.marquee-item{ color:var(--on-dark-muted); border-right-color:rgba(255,255,255,.12); }
+.marquee-item.acc{ color:var(--gold); }
+
+/* problemas */
+.prob-card{ background:#fff; }
+.prob-card:hover{ background:var(--panel); }
+.prob-card:hover .prob-num{ color:rgba(217,145,30,.45); }
+
+/* funciones: sección esmeralda oscuro */
+.features-section{ background:var(--dark); }
+.features-section .sec-label{ color:var(--gold); }
+.features-section .sec-title{ color:#fff; }
+.features-section .sec-sub{ color:var(--on-dark-muted); }
+.features-grid{ background:rgba(255,255,255,.12); }
+.feat{ background:rgba(255,255,255,.035); border-color:rgba(255,255,255,.10); }
+.feat:hover{ background:rgba(255,255,255,.08); }
+.feat-num{ color:rgba(255,255,255,.45); }
+.feat-title{ color:#fff; }
+.feat-text{ color:var(--on-dark-muted); }
+.feat-tag{ color:var(--gold); border-bottom-color:var(--gold); }
+
+/* idiomas */
+.lang-item:hover{ background:var(--panel); color:var(--btn); }
+
+/* precios */
+.base-plan{ background:#fff; border:1px solid var(--border); box-shadow:0 24px 50px -32px rgba(14,63,49,.4); }
+.base-plan-label{ background:var(--gold); color:var(--head); }
+.base-plan-info{ background:#fff; }
+.base-plan-price{ background:var(--panel); }
+.bp-amount{ color:var(--head); }
+.bp-amount sup{ color:var(--gold-text); }
+.bp-recur{ color:var(--gray); }
+.base-plan-list li::before,.price-list li::before,.feat-li .dash{ color:var(--gold); }
+.price-card{ background:#fff; }
+.price-card.featured{ background:#fff; border-top:3px solid var(--gold); box-shadow:0 24px 64px -28px rgba(14,63,49,.35); }
+.price-card.featured .price-amount{ color:var(--btn); }
+.price-badge{ background:var(--gold); color:var(--head); }
+.price-btn:hover{ border-color:var(--btn); color:var(--btn); }
+.card-left{ background:#fff; }
+.card-right{ background:var(--panel); }
+.combo-bar{ background:#fff; }
+.price-block .pval{ color:var(--head); }
+
+/* contacto y pie */
+.cta-section{ background:var(--panel); }
+.cta-demo-btn{ color:var(--head); }
+.cta-demo-btn:hover{ border-color:var(--btn); }
+footer{ background:var(--dark); border-top:none; }
+.footer-logo{ color:#fff; }
+footer p,footer a{ color:var(--on-dark-muted); }
+footer a:hover{ color:var(--gold); }
+
+/* FAQ, WhatsApp, caso real */
+.faq summary{ color:var(--head); }
+.faq summary::after{ color:var(--btn); }
+.wa-float{ color:#0C0C0C; box-shadow:0 6px 20px rgba(14,63,49,.32); }
+.phone{ border-color:rgba(217,145,30,.55); box-shadow:0 30px 60px -22px rgba(14,63,49,.55), 0 0 0 1px rgba(0,0,0,.35); }
+
+/* ajustes finos */
+nav{ background:rgba(248,250,249,.97); }
+.feat{ background:#114536; border-color:rgba(255,255,255,.10); }
+.feat:hover{ background:#155040; }
 </style>
 </head>
 <body>
@@ -373,7 +473,7 @@ footer a:hover{ color:var(--gold); }
       </div>
       <div style="padding-top:12px;">
         <div style="font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:1px;color:var(--accent);margin-bottom:4px;">PASO 1</div>
-        <div style="font-size:20px;font-weight:500;color:var(--text);margin-bottom:6px;">Escanea el QR en la mesa</div>
+        <div style="font-size:20px;font-weight:500;color:var(--head);margin-bottom:6px;">Escanea el QR en la mesa</div>
         <p style="font-size:15px;color:var(--muted);line-height:1.6;">El cliente apunta la cámara al código y en segundos abre el menú — sin descargar ninguna app.</p>
       </div>
     </div>
@@ -385,7 +485,7 @@ footer a:hover{ color:var(--gold); }
       </div>
       <div style="padding-top:12px;">
         <div style="font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:1px;color:var(--accent);margin-bottom:4px;">PASO 2</div>
-        <div style="font-size:20px;font-weight:500;color:var(--text);margin-bottom:6px;">Elige su idioma</div>
+        <div style="font-size:20px;font-weight:500;color:var(--head);margin-bottom:6px;">Elige su idioma</div>
         <p style="font-size:15px;color:var(--muted);line-height:1.6;">Español, English, Português, Italiano, Français, Русский — elige el suyo con un toque y el menú aparece en su lengua.</p>
       </div>
     </div>
@@ -397,7 +497,7 @@ footer a:hover{ color:var(--gold); }
       </div>
       <div style="padding-top:12px;">
         <div style="font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:1px;color:var(--accent);margin-bottom:4px;">PASO 3</div>
-        <div style="font-size:20px;font-weight:500;color:var(--text);margin-bottom:6px;">Explora el menú con fotos y precios actuales</div>
+        <div style="font-size:20px;font-weight:500;color:var(--head);margin-bottom:6px;">Explora el menú con fotos y precios actuales</div>
         <p style="font-size:15px;color:var(--muted);line-height:1.6;">Ve las fotos reales de cada plato, la descripción completa y el precio actualizado — todo en su idioma, sin depender del mozo.</p>
       </div>
     </div>
@@ -409,7 +509,7 @@ footer a:hover{ color:var(--gold); }
       </div>
       <div style="padding-top:12px;">
         <div style="font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:1px;color:var(--accent);margin-bottom:4px;">PASO 4</div>
-        <div style="font-size:20px;font-weight:500;color:var(--text);margin-bottom:6px;">Arma su pedido en el carrito</div>
+        <div style="font-size:20px;font-weight:500;color:var(--head);margin-bottom:6px;">Arma su pedido en el carrito</div>
         <p style="font-size:15px;color:var(--muted);line-height:1.6;">Suma los platos que quiere, ve el total en tiempo real y revisa su pedido antes de confirmar. Ideal para grupos — cada uno elige lo suyo.</p>
       </div>
     </div>
@@ -421,19 +521,19 @@ footer a:hover{ color:var(--gold); }
       </div>
       <div style="padding-top:12px;">
         <div style="font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:1px;color:var(--accent);margin-bottom:4px;">PASO 5</div>
-        <div style="font-size:20px;font-weight:500;color:var(--text);margin-bottom:6px;">Confirma el pedido</div>
+        <div style="font-size:20px;font-weight:500;color:var(--head);margin-bottom:6px;">Confirma el pedido</div>
         <p style="font-size:15px;color:var(--muted);line-height:1.6;">Con un toque confirma todo. La pantalla cambia a verde con el resumen listo para mostrar.</p>
       </div>
     </div>
 
     <!-- Step 6 -->
     <div class="fade" style="display:flex;gap:32px;align-items:flex-start;">
-      <div style="width:56px;height:56px;border:1px solid #1a5c2a;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:#1a5c2a;position:relative;z-index:1;">
+      <div style="width:56px;height:56px;border:1px solid #136F4D;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:#136F4D;position:relative;z-index:1;">
         <span style="font-size:22px;">🙋</span>
       </div>
       <div style="padding-top:12px;">
-        <div style="font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:1px;color:#1a5c2a;margin-bottom:4px;">PASO 6</div>
-        <div style="font-size:20px;font-weight:500;color:var(--text);margin-bottom:6px;">Llama al mozo y le muestra la pantalla</div>
+        <div style="font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:1px;color:#136F4D;margin-bottom:4px;">PASO 6</div>
+        <div style="font-size:20px;font-weight:500;color:var(--head);margin-bottom:6px;">Llama al mozo y le muestra la pantalla</div>
         <p style="font-size:15px;color:var(--muted);line-height:1.6;">El resumen aparece en español para que el mozo lo lea de inmediato — con los nombres de los platos, cantidades y total. Sin malentendidos, sin vueltas.</p>
       </div>
     </div>
